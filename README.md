@@ -1,2 +1,3 @@
-# ecowowretail-releases
-Distribution du compagnon Windows EcoWOWRetail : installateurs bêta et manifestes signés.
+# EcoRetail Releases
+
+Installateurs du compagnon Windows EcoRetail et manifestes de mise a jour signes.
